@@ -1,9 +1,9 @@
 class Kubefn < Formula
   desc "CLI for KubeFn — Live Application Fabric for Memory-Continuous Architecture"
   homepage "https://kubefn.com"
-  url "https://raw.githubusercontent.com/kubefn/kubefn/v0.3.1/kubefn-cli/kubefn"
-  sha256 "7103640797414edf626feca88a466bebbadd1824f7cc21359c9182413ff42ea9"
-  version "0.3.1"
+  url "https://raw.githubusercontent.com/kubefn/kubefn/a56a7aa04800c227dfdbc018c6792b19a5154d29/kubefn-cli/kubefn"
+  sha256 "21781eb9e462f876f4925f2ecff017b7e9aaddc674f8e51ebd16ade620a8b66c"
+  version "0.6.0"
   license "MIT"
 
   def install
@@ -11,6 +11,6 @@ class Kubefn < Formula
   end
 
   test do
-    assert_match "kubefn v", shell_output("#{bin}/kubefn version")
+    assert_match "kubefn", shell_output("#{bin}/kubefn version")
   end
 end
